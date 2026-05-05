@@ -1,9 +1,13 @@
 // ==UserScript==
 // @name         Instagram Comment Deleter
-// @namespace    http://tampermonkey.net/
-// @version      0.1
+// @namespace    https://github.com/1igaming/tampermonkey-instagram-comment-delete
+// @version      0.1.1
 // @description  Automatically deletes all of your comments on Instagram's "Your Activity" page.
-// @author       Antigravity
+// @author       1igaming
+// @homepageURL  https://github.com/1igaming/tampermonkey-instagram-comment-delete
+// @supportURL   https://github.com/1igaming/tampermonkey-instagram-comment-delete/issues
+// @downloadURL  https://raw.githubusercontent.com/1igaming/tampermonkey-instagram-comment-delete/main/instagram_comment_deleter.user.js
+// @updateURL    https://raw.githubusercontent.com/1igaming/tampermonkey-instagram-comment-delete/main/instagram_comment_deleter.user.js
 // @match        https://www.instagram.com/your_activity/interactions/comments*
 // @grant        none
 // ==/UserScript==
